@@ -242,6 +242,31 @@ czt extractlog <arquivo> <chave> [opções]
   czt extractlog app.log codigoMunicipio --saida municipios.txt
   ```
 
+### `czt mhtml2md`
+
+Converte uma página salva pelo navegador em MHTML para Markdown, pronta para ser lida por uma IA. Útil para páginas com captcha: abra no navegador, salve a página e converta o arquivo.
+
+**Uso:**
+```bash
+czt mhtml2md <arquivo.mhtml> [opções]
+```
+
+**Opções:**
+- `-o, --output <arquivo>`: Arquivo de saída (padrão: `<arquivo>.md`)
+- `--vigente`: Remove o texto riscado (revogado). Sem a opção, ele é marcado com `~~`
+
+**Exemplos:**
+
+- Converter mantendo o texto revogado marcado:
+  ```bash
+  czt mhtml2md resolucao.mhtml
+  ```
+
+- Gerar apenas o texto vigente:
+  ```bash
+  czt mhtml2md resolucao.mhtml --vigente -o resolucao-vigente.md
+  ```
+
 ## Contribuição
 
 Contribuições são bem-vindas! Sinta-se à vontade para abrir uma *issue* para relatar bugs ou sugerir novas funcionalidades.

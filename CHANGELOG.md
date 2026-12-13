@@ -5,6 +5,11 @@ Todas as mudanças notáveis neste projeto serão documentadas neste arquivo.
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/),
 e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [0.4.0] - 2026-12-13
+
+### Adicionado
+- Novo comando `mhtml2md`: converte uma página salva em MHTML para Markdown, marcando o texto riscado (revogado) com `~~` ou removendo-o com `--vigente`
+
 ## [0.3.2] - 2026-05-13
 
 ### Corrigido
