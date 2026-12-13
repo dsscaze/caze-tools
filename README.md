@@ -267,6 +267,18 @@ czt mhtml2md <arquivo.mhtml> [opções]
   czt mhtml2md resolucao.mhtml --vigente -o resolucao-vigente.md
   ```
 
+### `czt menu`
+
+Adiciona no Explorer do Windows o submenu **caze-tools** ao clicar com o botão direito em arquivos `.mhtml` e `.mht`. No Windows 11, ele fica em "Mostrar mais opções" (ou `Shift` + botão direito).
+
+**Uso:**
+```bash
+czt menu            # instala
+czt menu --remover  # remove
+```
+
+O comando gera um arquivo `.reg` na sua pasta de usuário e o abre para você confirmar. O menu usa o caminho atual do `czt`, então rode novamente se reinstalar o Python.
+
 ## Contribuição
 
 Contribuições são bem-vindas! Sinta-se à vontade para abrir uma *issue* para relatar bugs ou sugerir novas funcionalidades.

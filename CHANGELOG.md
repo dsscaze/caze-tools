@@ -5,6 +5,14 @@ Todas as mudanças notáveis neste projeto serão documentadas neste arquivo.
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.0/),
 e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [0.5.0] - 2026-12-13
+
+### Adicionado
+- Novo comando `menu`: adiciona no Explorer (Windows) o submenu `caze-tools` para converter arquivos MHTML em Markdown
+
+### Corrigido
+- Comando `mhtml2md`: não falha mais quando a saída é redirecionada no Windows
+
 ## [0.4.0] - 2026-12-13
 
 ### Adicionado

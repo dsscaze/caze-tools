@@ -8,6 +8,7 @@ from caze_tools.commands.rename import rename
 from caze_tools.commands.trimimg import trimimg
 from caze_tools.commands.extractlog import extractlog
 from caze_tools.commands.mhtml2md import mhtml2md
+from caze_tools.commands.menu import menu
 
 @click.group(no_args_is_help=True)
 def main():
@@ -23,6 +24,7 @@ main.add_command(rename)
 main.add_command(trimimg)
 main.add_command(extractlog)
 main.add_command(mhtml2md)
+main.add_command(menu)
 
 if __name__ == "__main__":
     main()

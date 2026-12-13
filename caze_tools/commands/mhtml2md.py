@@ -153,4 +153,4 @@ def mhtml2md(arquivo, output, vigente):
     destino = output or arquivo.with_suffix(".md")
     md = converter(ler_html(arquivo), vigente)
     destino.write_text(md, encoding="utf-8")
-    click.echo(f"{len(md)} caracteres extraídos → {destino}")
+    click.echo(f"{len(md)} caracteres extraídos em {destino}")
